@@ -1,0 +1,23 @@
+import styles from './Navbar.module.css'
+
+const links = [
+  { label: 'About', href: '#hero' },
+  { label: 'Skills', href: '#skills' },
+  { label: 'Projects', href: '#projects' },
+  { label: 'Contact', href: '#contact' },
+]
+
+export default function Navbar() {
+  return (
+    <nav className={styles.nav}>
+      <span className={styles.logo}>YourName</span>
+      <ul className={styles.links}>
+        {links.map(({ label, href }) => (
+          <li key={href}>
+            <a href={href} className={styles.link}>{label}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )
+}
