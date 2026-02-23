@@ -1,16 +1,30 @@
-# React + Vite
+# my-first-site
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+个人主页，基于 React + Vite 构建。
 
-Currently, two official plugins are available:
+## 功能模块
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Hero** — 姓名、头像、一句话介绍、跳转按钮
+- **Skills** — 技能标签，按前端 / 后端 / 工具分组
+- **Projects** — 项目卡片网格，含描述、技术栈、链接
+- **Contact** — 邮箱、GitHub、LinkedIn 联系方式
 
-## React Compiler
+## 技术栈
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite 7
+- CSS Modules（深色主题）
 
-## Expanding the ESLint configuration
+## 本地运行
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+# → http://localhost:5173
+```
+
+## 构建
+
+```bash
+npm run build
+```
